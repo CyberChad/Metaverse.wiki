@@ -1,1 +1,0 @@
-[insert lit review of ACT-R]
