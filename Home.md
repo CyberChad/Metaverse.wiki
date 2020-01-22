@@ -1,6 +1,7 @@
 Welcome! Here you will find everything you need to know about running and experimenting with the Metaverse framework.
 
 ![Metaverse](https://github.com/CyberChad/Metaverse/blob/master/wiki/retro-metaverse.jpg)
+<sup>_Reproduced with permission from wallpaperaccess.com/retro-wave 22-01-2020_</sup>
 
 ## What is Metaverse?
 
