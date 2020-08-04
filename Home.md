@@ -13,15 +13,18 @@ The Metaverse repository is dedicated to the development of a framework to suppo
 
 * ACT-R
 * SOAR
-* Sigma
+* Sigma (coming soon)
 
 ### Multiverse
 
 **Multiverse** is an abstract interface for a multitude of virtual environments that support the training and testing of intelligent agents. 
 
 Supported environments: 
-* OpenAI Gym
-* Starcraft 2.
+* OpenAI Gym (Single agent, perfect information)
+* Starcraft II (Single agent, imperfect information)
+* MITRE Caldera (Red/Blue team)
+* _HELK/Mordor (coming soon)_
+
 
 ### User Interface
 
